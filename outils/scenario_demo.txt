@@ -1,0 +1,59 @@
+tempo 126
+duree 68
+0 forme=0 onde=0.5 accord=0.5 glisse=0.35 type=0 suivi=1 coupure=0.25 resonance=0.8 modenv=0.42 boost=1 attaque=0 chute=0.38 maintien=1 relachement=0 cible=2 profondeur=0.81 vitesse=0.7 formelfo=1 synchro=1 volume=-8
+0 note 33 0.8 11.9
+0 note 36 0.8 11.9
+0 note 40 0.8 11.9
+0.5 coupure=0.262
+1.0 coupure=0.274
+1.5 coupure=0.286
+2.0 coupure=0.298
+2.5 coupure=0.310
+3.0 coupure=0.322
+3.5 coupure=0.334
+4.0 coupure=0.346
+4.5 coupure=0.358
+5.0 coupure=0.370
+5.5 coupure=0.382
+6.0 coupure=0.394
+6.5 coupure=0.406
+7.0 coupure=0.418
+7.5 coupure=0.430
+8.0 coupure=0.442
+8.5 coupure=0.454
+9.0 coupure=0.466
+9.5 coupure=0.478
+10.0 coupure=0.490
+10.5 coupure=0.502
+11.0 coupure=0.514
+11.5 coupure=0.526
+12 forme=0 onde=1 accord=1 glisse=0 type=0 suivi=1 coupure=0.45 resonance=0.25 modenv=0.35 boost=0 attaque=0.65 chute=0.8 maintien=1 relachement=1 cible=1 profondeur=0.12 vitesse=0.3 formelfo=1 synchro=1 volume=-6
+12 note 45 0.8 5.6
+12 note 52 0.8 5.6
+12 note 57 0.8 5.6
+12 note 60 0.8 5.6
+12 note 64 0.8 5.6
+18 note 41 0.8 5.6
+18 note 48 0.8 5.6
+18 note 53 0.8 5.6
+18 note 57 0.8 5.6
+18 note 60 0.8 5.6
+26 forme=0 onde=0.3 accord=0.6 glisse=0.4 type=0 suivi=1 coupure=0.75 resonance=0.2 modenv=0.1 boost=0 attaque=0 chute=0.6 maintien=1 relachement=1 cible=1 profondeur=0 vitesse=0.7 formelfo=1 synchro=1 volume=-7
+26 note 45 1 1.4
+27.5 note 45 1 0.4
+28 note 48 1 1
+29 note 43 1 0.9
+30 note 45 1 2.1
+32 note 57 1 1.9
+35 forme=0 onde=0.75 accord=0.8 glisse=0 type=0 suivi=1 coupure=0.38 resonance=0.3 modenv=0.5 boost=0 attaque=0 chute=0.45 maintien=0 relachement=1 cible=2 profondeur=0.05 vitesse=0.5 formelfo=2 synchro=1 volume=-6
+35 note 45 0.8 3.95
+39 note 48 0.8 3.95
+43 note 41 0.8 3.95
+47 note 43 0.8 3.95
+52 forme=1 onde=0.75 accord=0.4 glisse=0 type=0 suivi=1 coupure=0.5 resonance=0.5 modenv=0.4 boost=1 attaque=0 chute=0.5 maintien=1 relachement=0 cible=2 profondeur=0.3 vitesse=0.7 formelfo=1 synchro=1 volume=-9
+52 note 45 0.8 14
+52 note 48 0.8 14
+52 note 52 0.8 14
+52 note 55 0.8 14
+60 type=1
+64 type=2 coupure=0.55

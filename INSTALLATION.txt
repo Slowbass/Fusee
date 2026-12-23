@@ -1,0 +1,52 @@
+FUSEE - synthétiseur (VST3)
+===========================
+
+INSTALLATION DANS CUBASE (Windows)
+
+1. Fermez Cubase.
+2. Copiez le dossier "Fusee.vst3" (le dossier entier) dans :
+       C:\Program Files\Common Files\VST3\
+   Windows demandera une autorisation administrateur : acceptez.
+3. Ouvrez Cubase, ajoutez une piste instrument et choisissez "Fusee"
+   (catégorie Synth, fabricant "Ali").
+
+LES COMMANDES
+
+OSCILLATEUR
+- Forme : carré ou dent-de-scie. Elle change le rôle de Onde et Accord.
+- Onde, en dent-de-scie : à gauche, la synchro (le son se "déchire" puis
+  retombe, de plus en plus vite en approchant du centre) ; au centre,
+  1 dent ; à droite, de 2 à 8 dents.
+  Onde, en carré : largeur de l'impulsion (tout à gauche : muet), puis
+  modulation de largeur de plus en plus profonde et rapide.
+- Accord : à gauche, désaccord ; au centre, juste ; à droite, intervalles
+  et accords joués avec une seule touche. Tout à droite, "Unisson" : les
+  dents se répartissent sur les notes que vous tenez (jusqu'à 8).
+  En synchro : hauteur de départ de la déchirure.
+- Glissé : durée du glissé. Il n'agit qu'entre deux notes liées.
+
+FILTRE
+- Type, Coupure, Résonance (à fond, il siffle), Suivi clavier.
+- Mod. env. : ouverture par l'enveloppe, selon la force de frappe.
+- Boost : saturation après le filtre.
+
+ENVELOPPE
+- Attaque, Chute, Maintien (le son tient ou non).
+- Relâchement : oui = extinction à la vitesse de Chute ; non = coupure nette.
+
+LFO / ARPEGE
+- Cible : hauteur, filtre, ou arpégiateur (qui remplace alors le LFO).
+- Profondeur : profondeur du LFO. En arpège elle devient Étendue :
+  1 à 4 octaves à gauche, 8 motifs rythmiques à droite.
+- Vitesse : tout à gauche, le LFO donne une valeur au hasard par note.
+- Forme : forme du LFO, ou sens de l'arpège (montant, alterné, hasard).
+- Tempo : calé sur Cubase, ou libre.
+
+AU CLAVIER : molette de modulation = vibrato ; pression = filtre ;
+pitch bend = 12 demi-tons ; pédale de sustain prise en charge.
+Lancer rejoue la dernière note. Double-clic sur un bouton : valeur d'origine.
+
+APPLICATION AUTONOME
+"Fusee.exe" permet d'essayer l'instrument sans Cubase (bouton Lancer).
+Si Windows affiche "Windows a protégé votre ordinateur" : cliquez sur
+"Informations complémentaires" puis "Exécuter quand même".
